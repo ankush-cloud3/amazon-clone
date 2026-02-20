@@ -1,0 +1,323 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Amazon Clone</title>
+    <!--main css codes-->
+    <link rel="stylesheet" href="amazonHeader-styles.css" />
+    <link rel="stylesheet" href="amazonBody-styles.css" />
+
+    <!--the links to other things like fonts and images-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css"
+      integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <!------------------------------------------------------------------------------------------------------------------------>
+  <body>
+    <header class="header-container">
+      <div class="header-bar">
+        <!----------------------------------------------------------->
+        <div class="left-header">
+          <div class="logo-section">
+            <img src="images/amazon-logo.png" />
+            <p>.in</p>
+          </div>
+          <!-------------------------------->
+          <div class="location-address">
+            <div class="location">
+              <img src="images/location.png" alt="location image" />
+            </div>
+            <div class="address">
+              <p class="upper">Delivering to Hubli 560080</p>
+              <p class="lower">Update location</p>
+            </div>
+          </div>
+        </div>
+        <!----------------------------------------------------------->
+        <div class="middle-header">
+          <div class="all-block-near_searchBar">
+            <p>All</p>
+            <img src="images/arrow-dropdown.png" />
+          </div>
+          <input
+            class="search-bar"
+            type="text"
+            placeholder="Search Amazon.in"
+          />
+          <div class="search-icon-holder">
+            <img src="images/search-icon.png" alt="search-icon image" />
+          </div>
+        </div>
+        <!-------------------------------------------------------------->
+
+        <div class="right-header">
+          <div class="r-first">
+            <span class="fi fi-in"></span>
+            <p>EN</p>
+            <img src="images/rightside-arrow.png" />
+          </div>
+          <!----------------------------------->
+          <div class="sign-in-section">
+            <p class="upper">Hello, sign in</p>
+            <p class="lower">Account & Lists</p>
+          </div>
+          <!----------------------------------->
+          <div class="returns-orders">
+            <p class="upper">Returns</p>
+            <p class="lower">& Orders</p>
+          </div>
+          <!----------------------------------->
+          <div class="r-last">
+            <div class="cart-image">
+              <img src="images/cart.png" alt="shopping cart" />
+              <p class="cart-items">0</p>
+            </div>
+            <p>cart</p>
+          </div>
+        </div>
+      </div>
+      <!----------------------------------------------------------->
+      <!----------------------------------------------------------->
+      <div class="nav-bar">
+        <div class="nav-items">
+          <div><img src="images/sandwich.png" /></div>
+          <p>All</p>
+        </div>
+        <div class="nav-items" id="nav-extra"><p>Fresh</p></div>
+        <div class="nav-items" id="nav-extra"><p>MX Player</p></div>
+        <div class="nav-items" id="nav-extra">
+          <a
+            href="https://www.amazon.in/b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3"
+            target="_blank
+        "
+            ><p>Sell</p></a
+          >
+        </div>
+        <div class="nav-items"><p>Bestsellers</p></div>
+        <div class="nav-items" id="nav-extra"><p>Mobiles</p></div>
+        <div class="nav-items"><p>Today's Deals</p></div>
+        <div class="nav-items"><p>Customer Service</p></div>
+        <div class="nav-items"><p>New Releases</p></div>
+        <div class="nav-items" id="nav-extra"><p>Prime</p></div>
+        <div class="nav-items" id="nav-extra"><p>Fashion</p></div>
+        <div class="nav-items" id="nav-extra"><p>Amazon Pay</p></div>
+        <div class="nav-items" id="nav-extra"><p>Electronics</p></div>
+        <div class="nav-items" id="nav-extra"><p>Home & Kitchen</p></div>
+        <div class="nav-items" id="nav-extra"><p>Computers</p></div>
+        <div class="nav-items" id="nav-extra"><p>Books</p></div>
+        <div class="nav-items" id="nav-spl"><p>Extras</p></div>
+      </div>
+    </header>
+    <!----------------------------------------------------------->
+    <!----------------------------------------------------------->
+    <main>
+    <div class="top-poster">
+      <div class="banner">
+        <div class="banner-text">
+          <p style="font-weight: 200; font-size: 2.5rem">THE NEW</p>
+          <p
+            style="
+              font-weight: 500;
+              font-size: 4.2rem;
+              font-family: &quot;Courier New&quot;;
+            "
+          >
+            WARDROBE
+          </p>
+          <p id="price" style="font-weight: 300; font-size: 1.2rem">
+            Elevate your everyday style.
+          </p>
+          <p id="price" style="font-weight: 300; font-size: 1.2rem">
+            Starting at just ₹999.
+          </p>
+        </div>
+      </div>
+      <div class="poster-image"></div>
+    </div>
+    <div class="products-box" id="box1">
+      <div class="box-items">
+        <div class="title">Revamp your home in style</div>
+        <div class="image-grid-container">
+          <div class="images">
+            <img src="images/grid1-1.jpg" />Cushion covers, bedsheets & more
+          </div>
+          <div class="images">
+            <img src="images/grid1-2.jpg" />Figurines, vases & more
+          </div>
+          <div class="images"><img src="images/grid1-3.jpg" />Home Storage</div>
+          <div class="images">
+            <img src="images/grid1-4.jpg" />Lightning solutiions
+          </div>
+        </div>
+        <div class="explore-more">Explore All</div>
+      </div>
+      <!------------------------------------------->
+      <div class="box-items">
+        <div class="title">Bulk order discounts + Up to 18% GST savings</div>
+        <div class="image-grid-container">
+          <div class="images">
+            <img src="images/grid2-1.jpg" />Up to 45% off | Laptops
+          </div>
+          <div class="images">
+            <img src="images/grid2-2.jpg" />Up to 60% off | Kitchen appliances
+          </div>
+          <div class="images">
+            <img src="images/grid2-3.jpg" />Min 55% off | Office furniture
+          </div>
+          <div class="images">
+            <img src="images/grid2-4.jpg" />Register using Udyam, GST
+          </div>
+        </div>
+        <div class="explore-more">Create free account</div>
+      </div>
+
+      <!------------------------------------------->
+      <div class="box-items">
+        <div class="title">Appliances for your home | Up to 55% off</div>
+        <div class="image-grid-container">
+          <div class="images">
+            <img src="images/grid3-1.jpg" />Air conditioners
+          </div>
+          <div class="images">
+            <img src="images/grid3-2.jpg" />Refrigeretors
+          </div>
+          <div class="images"><img src="images/grid3-3.jpg" />Microwaves</div>
+          <div class="images">
+            <img src="images/grid3-4.jpg" />Washing machines
+          </div>
+        </div>
+        <div class="explore-more">See more</div>
+      </div>
+
+      <!------------------------------------------->
+      <div class="box-items" id="extra">
+        <div class="title">Starting ₹49 | Deals on home essentials</div>
+        <div class="image-grid-container">
+          <div class="images">
+            <img src="images/grid4-1.jpg" />Cleaning supplies
+          </div>
+          <div class="images">
+            <img src="images/grid4-2.jpg" />Bathroom accessories
+          </div>
+          <div class="images"><img src="images/grid4-3.jpg" />Home Tools</div>
+          <div class="images"><img src="images/grid4-4.jpg" />Wallpapers</div>
+        </div>
+        <div class="explore-more">Explore All</div>
+      </div>
+    </div>
+    <!------------------------------------------------------------------------------->
+    <div class="slidebar-container">
+      <div class="title">
+        Min. 50% off | Unique home finds | Amazon Brands & more<a
+          id="side-link"
+          href="#"
+          >See all</a
+        >
+      </div>
+      <div class="carousal">
+        <img src="images/caroousal-1.jpg" />
+        <img src="images/caroousal-2.jpg" />
+        <img src="images/caroousal-3.jpg" />
+        <img src="images/caroousal-4.jpg" />
+        <img src="images/caroousal-5.jpg" />
+        <img src="images/caroousal-6.jpg" />
+        <img src="images/caroousal-7.jpg" />
+        <img src="images/caroousal-8.jpg" />
+        <img src="images/caroousal-9.jpg" />
+        <img src="images/caroousal-10.jpg" />
+        <img src="images/caroousal-11.jpg" />
+        <img src="images/caroousal-12.jpg" />
+      </div>
+    </div>
+    <!-------------------------------------------------------------------------------->
+    <div class="single-image-container">
+      <div class="box-items">
+        <p class="title">
+          Starting ₹70,348 | From daily commutes to weekend thrills
+        </p>
+        <img src="images/box2-1.jpg" />
+        <p class="explore-more">See more</p>
+      </div>
+      <div class="box-items">
+        <p class="title">Up to 50% off | International brands</p>
+        <img src="images/box2-2.jpg" />
+        <p class="explore-more">See more offers</p>
+      </div>
+      <div class="box-items">
+        <p class="title">Limited Time Offer on Sports Shoes</p>
+        <img src="images/box2-3.jpg" />
+        <p class="explore-more">Explore more</p>
+      </div>
+      <div class="box-items" id="extra">
+        <p class="title">Best Sellers in Home & Kitchen</p>
+        <img src="images/box2-4.jpg" />
+        <p class="explore-more">some more related items</p>
+      </div>
+    </div>
+    <!------------------------------------------------------------------------------------>
+    <div class="penaltimate-signin">
+      <p class="ps-content">See personalized recommendations</p>
+      <button class="sign-in-button">Sign In</button>
+      <p id="user-add">New customer? <span>Start here</span></p>
+    </div>
+    <a href="#"> <div id="back-to-top">Back to top</div></a>
+    </main>
+    <!------------------------------------------------------------------------------------>
+    <footer>
+      <div class="info">
+        <p id="info-heading">Get to Know Us</p>
+        <p>About Amazon</p>
+        <p>Careers</p>
+        <p>Press Releases</p>
+        <p>Amazon Science</p>
+      </div>
+      <div class="info">
+        <p id="info-heading">Connect with Us</p>
+        <p>Facebook</p>
+        <p>Twitter</p>
+        <p>Instagram</p>
+      </div>
+      <div class="info">
+        <p id="info-heading">Make Money with Us</p>
+        <p>Sell on Amazon</p>
+        <p>Sell under Amazon Accelerator</p>
+        <p>Protect and Build Your Brand</p>
+        <p>Amazon Global Selling</p>
+        <p>Supply to Amazon</p>
+        <p>Become an Affiliate</p>
+        <p>Fulfilment by Amazon</p>
+        <p>Advertise Your Products</p>
+        <p>Amazon Pay on Merchants</p>
+      </div>
+      <div class="info">
+        <p id="info-heading">Let Us Help You</p>
+        <p>Your Account</p>
+        <p>Returns Centre</p>
+        <p>Recalls and Product Safety Alerts</p>
+        <p>100% Purchase Protection</p>
+        <p>Amazon App Download</p>
+        <p>Help</p>
+      </div>
+    </footer>
+  </body>
+</html>
