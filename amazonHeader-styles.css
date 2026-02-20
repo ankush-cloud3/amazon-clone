@@ -89,9 +89,35 @@ body{
 .all-block-near_searchBar {
   background-color: #e6e6e6;
   width: 50px;
+  position: relative;
   height: 40px;
   margin-left: 15px;
   border-radius: 4px 0px 0px 4px;
+}
+.dropdown{
+  position:absolute;
+  top:40px;
+  display: flex;
+  flex-direction: column;
+  left:0px;
+  width:140px;
+  height:250px;
+  overflow-y: auto;
+  background-color: #fffffe;
+  display: none;
+}
+.dropdown p{
+    padding:7px;
+    border:1px solid transparent;
+    color: black;
+    white-space: nowrap;
+}
+.dropdown p:hover{
+  border: 1px solid grey;
+  background-color: rgba(200, 197, 197, 0.4);
+}
+.all-block-near_searchBar:hover .dropdown{
+  display: flex;
 }
 .all-block-near_searchBar img {
   width: 17px;
