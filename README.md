@@ -15,7 +15,7 @@ The goal of this project was to practice layout, positioning, and styling.
 
 ## How to Run
 1. Download the repository
-2. Open amazonClone.html in your browser
+2. Open homePage.html in your browser
 
 ## Author
 Ankush Shenoy
